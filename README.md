@@ -1,6 +1,6 @@
 ## My interactive website project, built with HTML, CSS, and JavaScript.
 
-**Note: This project was created as part of my programming learning journey.**
+**Note: This project was created as part of my programming learning journey and my portfolio.**
 
 ## Features
 * Persona 5 Inspired UI
